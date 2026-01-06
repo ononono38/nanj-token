@@ -1,0 +1,10 @@
+{
+  "name": "なんJコイン",
+  "symbol": "NANJ",
+  "description": "なんJ文化をモチーフにしたSolanaトークン",
+  "image": "https://raw.githubusercontent.com/ononono38/nanj-token/main/logo.png",
+  "attributes": [
+    { "trait_type": "community", "value": "なんJ" },
+    { "trait_type": "network", "value": "mainnet" }
+  ]
+}
